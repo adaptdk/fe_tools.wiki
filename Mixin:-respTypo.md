@@ -1,4 +1,4 @@
-### Responsive Typography - (RespTypo) 
+### Responsive Typography - (respTypo) 
 Place the mixin in the root of the scss file, out of a selector in your base typography scss file
 
 #### Params
