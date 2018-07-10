@@ -1,4 +1,3 @@
-# Setup
 * Add node module to your package.json
 ```console
 yarn add -D @adaptagency/fe_tools
